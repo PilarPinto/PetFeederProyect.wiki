@@ -3,7 +3,7 @@
 
 
 ![petfreeder](https://github.com/PilarPinto/PetFeederProyect/blob/master/PETIMAGE.png)
-Tomada de http://reachoutradio.org/programs/petsus
+##### Modificada de http://reachoutradio.org/programs/petsus
 
 ## Funciones
 
