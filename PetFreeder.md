@@ -19,5 +19,5 @@
 
 ![petfreeder](https://github.com/PilarPinto/PetFeederProyect/blob/master/DiaFUnc.PNG)
 
-*Referencia*
-[Ávila Raul] Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
+**Referencia**
+[1]*Ávila Raul* Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
