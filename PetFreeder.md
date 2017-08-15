@@ -1,6 +1,6 @@
 ### The solution you and your pet needs
 
-**Problema:** Según el periódico El Espectador, 6 de cada 10 Colombianos tienen mascota. Gran proporción de esas personas trabaja, estudia o realiza actividades fuera de su casa, por lo que las mascotas pueden pasar varias horas solas sin recibir alimento. Para resolver este problema está: **PetFreeder**.
+**Problema:** Según la revista Dinero, este año, 1 de cada 3 Colombianos tienen mascota, se muestra que hay una tendencia en el crecimiento de este factor. Gran proporción de esas personas trabaja, estudia o realiza actividades fuera de su casa, por lo que las mascotas pueden pasar varias horas solas sin recibir alimento. Para resolver este problema está: **PetFreeder**.
 
 ![petfreeder](https://github.com/PilarPinto/PetFeederProyect/blob/master/PETIMAGE.png)
 ##### Modificada de http://reachoutradio.org/programs/petsus
@@ -18,3 +18,6 @@
 # Diagrama funcional
 
 ![petfreeder](https://github.com/PilarPinto/PetFeederProyect/blob/master/DiaFUnc.PNG)
+
+*Referencia*
+[Ávila Raul] Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
