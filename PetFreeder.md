@@ -1,6 +1,6 @@
 ### The solution you and your pet needs
 
-#Problema: Según el espectador 6 de cada 10 Colombianos tienen mascota, como se sabe una gran proporción de esas personas trabaja, estudia o realiza actividades fuera de su casa. Por lo que las mascotas pueden pasar varias horas solas, sin poderse alimentar, por tanto se propone el siguiente proyecto como solución.
+**Problema:** Según el espectador 6 de cada 10 Colombianos tienen mascota, como se sabe una gran proporción de esas personas trabaja, estudia o realiza actividades fuera de su casa. Por lo que las mascotas pueden pasar varias horas solas, sin poderse alimentar, por tanto se propone el siguiente proyecto como solución.
 
 ![petfreeder](https://github.com/PilarPinto/PetFeederProyect/blob/master/PETIMAGE.png)
 ##### Modificada de http://reachoutradio.org/programs/petsus
