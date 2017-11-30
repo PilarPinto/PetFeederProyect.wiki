@@ -11,6 +11,8 @@
 * Aliméntala si prefieres manualmente o a través de la app en tu celular.
 * Controla las porciones entregadas a tu mascota 
 
+# Diagrama de bloques
+
 
 # Diagrama estructural
 
@@ -19,6 +21,10 @@
 # Diagrama funcional
 
 ![petfreeder](https://github.com/PilarPinto/PetFeederProyect/blob/master/DiaFUnc.PNG)
+
+# Elementos de hardware
+
+
 
 **Referencia**
 [1]*Ávila Raul* Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
