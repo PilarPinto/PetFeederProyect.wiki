@@ -20,7 +20,7 @@
 
 # Diagrama funcional
 
-![petfreeder](https://github.com/PilarPinto/PetFeederProyect/blob/master/Diagrama Funcional.png)
+![](PetFeederProyect/Diagrama Funcional.png)
 
 # Elementos de hardware
 
