@@ -9,6 +9,7 @@
 
 * Modifica los días, horas y número de veces a alimentar a tu mascota desde tu celular.
 * Aliméntala si prefieres manualmente o a través de la app en tu celular.
+* Controla las porciones entregadas a tu mascota 
 
 
 # Diagrama estructural
