@@ -23,7 +23,11 @@
 ![](https://github.com/PilarPinto/PetFeederProyect/blob/master/Diagrama%20Funcional.png)
 
 # Elementos de hardware
+## Matrix Creator
+La tarjeta de desarrollo Matrix creator cuenta con integración de varios sensores de gran utilidad como un sensor ultravioleta, un sensor de presión, un acelerómetro, un giroscopio, un magnetometro, un sensor de hunmedad, un sensor de temperatura, además cuenta con micrófonos y lo relevante para este proyecto es que esta tarjeta de desarrollo viene integrada con una FPGA Xilinx Spartan 6, con la que se pretende programar el procesador LM32.
 
+A continuación una vista frontal y trasera de la tarjeta Matrix Creator.
+![](https://github.com/PilarPinto/PetFeederProyect/blob/master/matrx%20creator.png)  
 ## RTC
 
 El dispositivo RTC permite entregar una fecha, hora, minutos y segundos, esta compuesto por el integrado DS1307 embebido en un chip que cuenta con alimentación continua debido a una bateria de Litio. 
@@ -53,5 +57,14 @@ A continuación de muestra la trama de bits usada en el proceso de lectura.
 ![](https://github.com/PilarPinto/PetFeederProyect/blob/master/276240156-LecturaRTC.png)
 
 
+## Módulo de Wifi ESP8266
+
+El Módulo WiFi ESP8266 es un SOC autónomo con una pila de protocolos TCP / IP integrados que le permite a cualquier microcontrolador acceder a su red WiFi. El ESP8266 es capaz de alojar una aplicación o descargar todas las funciones de red Wi-Fi de otro procesador de aplicaciones. Cada módulo ESP8266 viene preprogramado con un comando AT que configura el firmware, lo que significa que simplemente puede conectarlo a su dispositivo Arduino y obtener la mayor capacidad de WiFi que ofrece WiFi Shield (¡y eso viene de la caja)! El módulo ESP8266 es una placa extremadamente rentable con una gran comunidad en constante crecimiento.
+
+Este módulo tiene una capacidad suficiente de procesamiento y almacenamiento a bordo que le permite integrarse con los sensores y otros dispositivos específicos de la aplicación a través de sus GPIO con un desarrollo mínimo inicial y carga mínima durante el tiempo de ejecución. Su alto grado de integración en el chip permite un circuito externo mínimo, incluido el módulo frontal, diseñado para ocupar un área mínima de PCB. El ESP8266 admite APSD para aplicaciones VoIP e interfaces de coexistencia Bluetooth, contiene un RF autocalibrado que le permite funcionar en todas las condiciones operativas y no requiere partes RF externas.
+
+A continuación una foto de este chip.
+
+![](https://github.com/PilarPinto/PetFeederProyect/blob/master/WiFi%20Serial%20Transceiver%20Module.jpg)
 **Referencia**
 [1]*Ávila Raul* Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
