@@ -68,13 +68,13 @@ A continuación una foto de este chip.
 
 Este módulo se controla por medio de comandos AT, como se mencionó anteriormente. Algunos de estos comandos son.
 
-AT+CWMODE_DEF=X. Configura modo de operación.
-AT+CWMODE?. Indica el modo de operación actual.
-AT+CWJAP_DEF="ssid","pass". Conecta a una red WiFi.
-AT+CIPSTA?. Lee la dirección IP, cliente y/o servidor.
-AT+CIPSTA=ip. Asígna una IP al modulo cuando se configura como cliente.
-AT+CWLAP . Proporciona una lista con las redes disponibles al módulo WiFi.
-AT+CWQAP . Desconecta el módulo de la red. 
+* AT+CWMODE_DEF=X. Configura modo de operación.
+* AT+CWMODE?. Indica el modo de operación actual.
+* AT+CWJAP_DEF="ssid","pass". Conecta a una red WiFi.
+* AT+CIPSTA?. Lee la dirección IP, cliente y/o servidor.
+* AT+CIPSTA=ip. Asígna una IP al modulo cuando se configura como cliente.
+* AT+CWLAP . Proporciona una lista con las redes disponibles al módulo WiFi.
+* AT+CWQAP . Desconecta el módulo de la red. 
 
 
 ## Motor DC
