@@ -31,5 +31,22 @@ Los registros de este dispositivo están localizados desde la dirección 00h a 0
 
 ![](https://github.com/PilarPinto/PetFeederProyect/blob/master/2822215068-estructura%20datos%20RTC.png)
 
+
+La información del tiempo y de las fechas del calendario se obtienen leyendo los bytes de los registros apropiados. Estos datos se almacenan en formato BCD. Al ver la anterior imagen se observa que el bit 7 del registro cero es el bit (CH), este bit representa la detención del reloj, significando que cuando este bit se pone en uno, el oscilador se deshabilita, en caso contrario (0) este se habilita.
+Al ver, la imagen anterior se observa que este dispositivo tiene la posibilidad de ajustar el tiempo en formato de 24 horas, o en el formato de 12 horas, que por ejemplo, si esta seleccionado el bit 5 es el bit que define AM o PM representado por 1.
+Así mismo se hace la lectura de los demás registros accediendo por medio de las direcciones de memoria.
+Por otro lado el RTC debe tener resistencias de pull up debido a su configuración con terminación en circuito abierto como se observa en la siguiente imagen . Pero estas en el chip utilizado vienen integradas. 
+
+
+![](https://github.com/PilarPinto/PetFeederProyect/blob/master/3684544354-pullUp.png)
+
+El integrado DS1307 soporta dos cables bi-direccionales y un protocolo de transmisión de datos, este dispositivo puede actuar como transmisor o receptor de datos dependiendo de como trate los datos. El uso de este protocolo permite al dispositivo RTC comunicarse con un maestro para transmitir y recibir los datos ya que es bi-direccional. A continuación se muestra para el proceso de escritura la trama de bits usada para la comunicación en modo de escritura.
+
+![](https://github.com/PilarPinto/PetFeederProyect/blob/master/3087288709-escrituraRTC.png)
+
+
+A continuación de muestra la trama de bits usada en el proceso de lectura. 
+
+![](https://github.com/PilarPinto/PetFeederProyect/blob/master/276240156-LecturaRTC.png)
 **Referencia**
 [1]*Ávila Raul* Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
