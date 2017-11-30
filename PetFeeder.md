@@ -5,7 +5,7 @@
 ![petfreeder](https://github.com/PilarPinto/PetFeederProyect/blob/master/PETIMAGE.png)
 ##### Modificada de http://reachoutradio.org/programs/petsus
 
-## Funciones
+# Funciones
 
 * Modifica los días, horas y número de veces a alimentar a tu mascota desde tu celular.
 * Aliméntala si prefieres manualmente o a través de la app en tu celular.
@@ -24,7 +24,12 @@
 
 # Elementos de hardware
 
+##RTC
 
+El dispositivo RTC permite entregar una fecha, hora, minutos y segundos, esta compuesto por el integrado DS1307 embebido en un chip que cuenta con alimentación continua debido a una bateria de Litio. Este dispositivo hace uso del protocolo I2C para generar una transmisión de los datos refrescando cada segundo los mismos.
+Los registros de este dispositivo están localizados desde la dirección 00h a 07h.
+
+![](https://github.com/PilarPinto/PetFeederProyect/blob/master/2822215068-estructura%20datos%20RTC.png)
 
 **Referencia**
 [1]*Ávila Raul* Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
