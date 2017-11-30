@@ -24,7 +24,7 @@
 
 # Elementos de hardware
 
-##RTC
+## RTC
 
 El dispositivo RTC permite entregar una fecha, hora, minutos y segundos, esta compuesto por el integrado DS1307 embebido en un chip que cuenta con alimentación continua debido a una bateria de Litio. Este dispositivo hace uso del protocolo I2C para generar una transmisión de los datos refrescando cada segundo los mismos.
 Los registros de este dispositivo están localizados desde la dirección 00h a 07h.
