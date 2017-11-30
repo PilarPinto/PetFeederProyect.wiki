@@ -64,13 +64,13 @@ El Módulo WiFi ESP8266 es un SOC autónomo con una pila de protocolos TCP / IP 
 Este módulo tiene una capacidad suficiente de procesamiento y almacenamiento a bordo que le permite integrarse con los sensores y otros dispositivos específicos de la aplicación a través de sus GPIO con un desarrollo mínimo inicial y carga mínima durante el tiempo de ejecución. Su alto grado de integración en el chip permite un circuito externo mínimo, incluido el módulo frontal, diseñado para ocupar un área mínima de PCB. El ESP8266 admite APSD para aplicaciones VoIP e interfaces de coexistencia Bluetooth, contiene un RF autocalibrado que le permite funcionar en todas las condiciones operativas y no requiere partes RF externas.
 
 A continuación una foto de este chip.
-
+![](https://github.com/PilarPinto/PetFeederProyect/blob/master/WiFi%20Serial%20Transceiver%20Module.jpg)
 ## Motor DC
 
 Se hace uso de un motor DC de 12 V para aprovechar el torque generado por este mismo con el fin de que permita la entrega de las porciones de comida a la mascota por medio de el acople de este a un sistema de dosificación
 
 ![](https://github.com/PilarPinto/PetFeederProyect/blob/master/motor.jpg) 
 
-![](https://github.com/PilarPinto/PetFeederProyect/blob/master/WiFi%20Serial%20Transceiver%20Module.jpg)
+
 **Referencia**
 [1]*Ávila Raul* Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
