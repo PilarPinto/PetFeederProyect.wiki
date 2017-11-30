@@ -74,3 +74,6 @@ Se hace uso de un motor DC de 12 V para aprovechar el torque generado por este m
 
 **Referencia**
 [1]*Ávila Raul* Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
+[2]Matrix Creator
+[3]DS1307 Datasheet
+[4]Tomado de_ https://www.sparkfun.com/products/13678
