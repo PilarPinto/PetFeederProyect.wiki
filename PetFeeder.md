@@ -65,6 +65,12 @@ Este módulo tiene una capacidad suficiente de procesamiento y almacenamiento a 
 
 A continuación una foto de este chip.
 
+## Motor DC
+
+Se hace uso de un motor DC de 12 V para aprovechar el torque generado por este mismo con el fin de que permita la entrega de las porciones de comida a la mascota por medio de el acople de este a un sistema de dosificación
+
+![](https://github.com/PilarPinto/PetFeederProyect/blob/master/motor.jpg) 
+
 ![](https://github.com/PilarPinto/PetFeederProyect/blob/master/WiFi%20Serial%20Transceiver%20Module.jpg)
 **Referencia**
 [1]*Ávila Raul* Mascotas en Colombia: Cariño con Millones. Tomado de: http://www.dinero.com/opinion/columnistas/articulo/mascotas-en-colombia-carino-con-millones-por-raul-avila/224703
