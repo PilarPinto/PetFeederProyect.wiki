@@ -65,6 +65,18 @@ Este módulo tiene una capacidad suficiente de procesamiento y almacenamiento a 
 
 A continuación una foto de este chip.
 ![](https://github.com/PilarPinto/PetFeederProyect/blob/master/WiFi%20Serial%20Transceiver%20Module.jpg)
+
+Este módulo se controla por medio de comandos AT, como se mencionó anteriormente. Algunos de estos comandos son.
+
+AT+CWMODE_DEF=X. Configura modo de operación.
+AT+CWMODE?. Indica el modo de operación actual.
+AT+CWJAP_DEF="ssid","pass". Conecta a una red WiFi.
+AT+CIPSTA?. Lee la dirección IP, cliente y/o servidor.
+AT+CIPSTA=ip. Asígna una IP al modulo cuando se configura como cliente.
+AT+CWLAP . Proporciona una lista con las redes disponibles al módulo WiFi.
+AT+CWQAP . Desconecta el módulo de la red. 
+
+
 ## Motor DC
 
 Se hace uso de un motor DC de 12 V para aprovechar el torque generado por este mismo con el fin de que permita la entrega de las porciones de comida a la mascota por medio de el acople de este a un sistema de dosificación
